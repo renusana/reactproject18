@@ -1,0 +1,28 @@
+/* Miniproject 1- Modal popup styling */
+
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, .6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-box {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    width: 350px;
+    text-align: center;
+}
+
+.btn,
+.close-btn {
+    padding: 8px 14px;
+    border: none;
+    cursor: pointer;
+    background: #6200ea;
+    color: #fff;
+    border-radius: 5px;
+}

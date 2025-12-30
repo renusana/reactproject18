@@ -1,0 +1,24 @@
+/* Miniproject 3 - Confirmation Dialogbox styling */
+
+.confirm-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, .6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.confirm-box {
+    background: rgb(225, 199, 82);
+    padding: 25px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+button {
+    margin: 5px;
+    padding: 8px 12px;
+    cursor: pointer;
+   
+}
